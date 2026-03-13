@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expensive tracker Project</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <body>
+        <h1>Expense Tracker</h1>
+    
+        <div class="card">
+            <div class="input-row">
+            <input type="text" id="expenseName" placeholder="Expense Name">
+            <input type="number" id="expenseAmount" placeholder="Amount" min="0">
+        <select id="expenseCategory">
+            <option value="" disabled selected>Select Category</option>
+            <option>Food</option>
+            <option>Transport</option>
+            <option>Housing</option>
+            <option>Entertainment</option>
+            <option>Health</option>
+            <option>Other</option>
+        </select>
+
+    <button class="add-btn" onclick="addExpense()">Add Expense</button>
+</div>
+
+
+    <table>
+        <thead>
+        <tr>
+        <th>Expense Name</th>
+        <th>Amount</th>
+        <th>Category</th>
+        <th>Action</th>
+        </tr>
+        </thead>
+        <tbody id="expenseTable"></tbody>
+    </table>
+
+<div class="total-row" id="finalTotal">"Total: $0"</div>
+</div>
+</body>
+</html>
